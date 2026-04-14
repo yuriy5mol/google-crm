@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  crm-backend:
+    build: .
+    container_name: crm-fastapi-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      # Проброс текущей папки внутрь контейнера
+      - ./:/code
+    env_file:
+      - .env
+    restart: unless-stopped

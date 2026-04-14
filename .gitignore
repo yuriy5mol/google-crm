@@ -1,0 +1,20 @@
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Google Credentials & GUI Settings
+*.json
+!package.json
+!package-lock.json
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
